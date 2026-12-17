@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Pedro Guia, desarrollo web para pymes de Lima. Ingeniería de Software en la UPC. Founder de Kodena" width="100%" />
+<img src="assets/portada.svg" alt="Pedro Guia, desarrollo web para pymes y empresas de Lima. Ingeniería de Software en la UPC. Founder de Kodena" width="100%" />
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=Pedrivizz&label=Visitas&color=1F4E5F&style=flat-square" alt="Visitas al perfil" /></p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1500&color=C98A3D&center=true&vCenter=true&width=640&height=36&lines=Webs+y+sistemas+para+pymes+de+Lima;React+%2B+TypeScript+%2B+Supabase;Agentes+de+pedidos+por+chat+y+voz" alt="Webs y sistemas para pymes de Lima · React + TypeScript + Supabase · Agentes de pedidos por chat y voz" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1500&color=C98A3D&center=true&vCenter=true&width=640&height=36&lines=Webs+y+sistemas+para+pymes+y+empresas+de+Lima;React+%2B+TypeScript+%2B+Supabase;Agentes+de+pedidos+por+chat+y+voz" alt="Webs y sistemas para pymes y empresas de Lima · React + TypeScript + Supabase · Agentes de pedidos por chat y voz" />
 
 </div>
 
@@ -18,7 +18,7 @@
 
 ### Kodena
 
-<a href="https://kodena-neon.vercel.app"><img src="assets/kodena.svg" width="100%" alt="Kodena: webs, agentes con IA y apps a tu medida para pymes y empresas de Lima" /></a>
+<a href="https://kodena-neon.vercel.app"><img src="assets/kodena-logo.svg" width="100%" alt="Kodena: webs, agentes con IA y apps a tu medida para pymes y empresas de Lima" /></a>
 
 Hoy trabajamos con **Woodland Perú**, la empresa de teca para la que construimos su web, su catálogo, a Teca (su asistente para cotizar por chat) y su sistema interno de pedidos e inventario. Empezamos en la Hackatón Transforma+ MIPYME 2026. Es nuestro primer cliente y vamos por más.
 
