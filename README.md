@@ -14,11 +14,11 @@
 
 - 🎓 Estudio Ingeniería de Software en la **UPC**
 - 🧩 Hago webs completas, del diseño a la base de datos, con **React**, **TypeScript** y **Supabase**
-- ⌨️ Soy founder de **Kodena**, una startup de Lima que hace webs, agentes con IA y apps a medida para pymes
+- ⌨️ Soy founder de **Kodena**, una startup de Lima que hace webs, agentes con IA y apps a medida para pymes y empresas
 
 ### Kodena
 
-<a href="https://kodena-neon.vercel.app"><img src="assets/kodena-card.svg" width="100%" alt="Kodena: webs, agentes con IA y apps a tu medida para pymes de Lima" /></a>
+<a href="https://kodena-neon.vercel.app"><img src="assets/kodena-card.svg" width="100%" alt="Kodena: webs, agentes con IA y apps a tu medida para pymes y empresas de Lima" /></a>
 
 Hoy trabajamos con **Woodland Perú**, la empresa de teca para la que construimos su web, su catálogo, a Teca (su asistente para cotizar por chat) y su sistema interno de pedidos e inventario. Empezamos en la Hackatón Transforma+ MIPYME 2026. Es nuestro primer cliente y vamos por más.
 
