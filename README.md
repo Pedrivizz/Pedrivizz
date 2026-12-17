@@ -18,7 +18,7 @@
 
 ### Kodena
 
-<a href="https://kodena-neon.vercel.app"><img src="assets/kodena-card.svg" width="100%" alt="Kodena: webs, agentes con IA y apps a tu medida para pymes y empresas de Lima" /></a>
+<a href="https://kodena-neon.vercel.app"><img src="assets/kodena.svg" width="100%" alt="Kodena: webs, agentes con IA y apps a tu medida para pymes y empresas de Lima" /></a>
 
 Hoy trabajamos con **Woodland Perú**, la empresa de teca para la que construimos su web, su catálogo, a Teca (su asistente para cotizar por chat) y su sistema interno de pedidos e inventario. Empezamos en la Hackatón Transforma+ MIPYME 2026. Es nuestro primer cliente y vamos por más.
 
