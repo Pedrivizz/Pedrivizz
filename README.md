@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" alt="Pedro Guia, desarrollo web para pymes de Lima. Ingeniería de Software en la UPC. Founder de W.A.S.D" width="100%" />
+<img src="assets/header.svg" alt="Pedro Guia, desarrollo web para pymes de Lima. Ingeniería de Software en la UPC. Founder de Kodena" width="100%" />
 
 <p align="center"><img src="https://komarev.com/ghpvc/?username=Pedrivizz&label=Visitas&color=1F4E5F&style=flat-square" alt="Visitas al perfil" /></p>
 
@@ -14,18 +14,18 @@
 
 - 🎓 Estudio Ingeniería de Software en la **UPC**
 - 🧩 Hago webs completas, del diseño a la base de datos, con **React**, **TypeScript** y **Supabase**
-- ⌨️ Soy founder de **W.A.S.D**, una startup que lleva a las pymes de Lima a internet
+- ⌨️ Soy founder de **Kodena**, una startup de Lima que hace webs, agentes con IA y apps a medida para pymes
 
-### W.A.S.D
+### Kodena
 
-<a href="https://github.com/W-A-S-D-2-0"><img src="assets/wasd-card.svg" width="100%" alt="W.A.S.D: startup de Lima que ayuda a pymes a conseguir, atender y fidelizar clientes por internet" /></a>
+<a href="https://kodena-neon.vercel.app"><img src="assets/kodena-card.svg" width="100%" alt="Kodena: webs, agentes con IA y apps a tu medida para pymes de Lima" /></a>
 
-Hoy trabajamos con **Woodland Perú**, la empresa de teca para la que empezamos a construir su plataforma comercial en la Hackatón Transforma+ MIPYME 2026. Es nuestro primer cliente y vamos por más.
+Hoy trabajamos con **Woodland Perú**, la empresa de teca para la que construimos su web, su catálogo, a Teca (su asistente para cotizar por chat) y su sistema interno de pedidos e inventario. Empezamos en la Hackatón Transforma+ MIPYME 2026. Es nuestro primer cliente y vamos por más.
 
 ### Proyectos
 
 <p align="center">
-<a href="https://woodland-peru-web.vercel.app"><img src="assets/destacado-woodland.svg" width="100%" alt="Woodland Perú: plataforma comercial para una empresa de teca, hecha con W.A.S.D en la Hackatón Transforma+ MIPYME 2026" /></a>
+<a href="https://woodlandpe.com"><img src="assets/destacado-woodland.svg" width="100%" alt="Woodland Perú: plataforma comercial para una empresa de teca, hecha con Kodena en la Hackatón Transforma+ MIPYME 2026" /></a>
 </p>
 
 <details>
